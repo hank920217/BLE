@@ -1,0 +1,174 @@
+/* Styles specific to the user and admin pages (shared components). */
+
+.status-bar {
+  margin-bottom: 16px;
+  padding: 8px 12px;
+  background-color: #e3f2fd;
+  color: #0d47a1;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.device-list {
+  margin-bottom: 16px;
+  background-color: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+.device-list-header {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.device-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.device-table th,
+.device-table td {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+  font-size: 14px;
+}
+
+.device-table th {
+  background-color: #f0f0f0;
+  font-weight: 600;
+}
+
+.device-table tr:last-child td {
+  border-bottom: none;
+}
+
+.device-table input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+}
+
+.control-panel {
+  margin-bottom: 16px;
+  background-color: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.control-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.preset-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn-preset {
+  padding: 8px 14px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f9f9f9;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-preset:not(:disabled):hover {
+  background-color: #ececec;
+}
+
+.btn-preset:disabled {
+  background-color: #eeeeee;
+  color: #aaaaaa;
+  cursor: not-allowed;
+}
+
+.log-panel {
+  margin-bottom: 16px;
+  background-color: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.log-header h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.btn-link.small {
+  font-size: 14px;
+  padding: 4px;
+  color: #1976d2;
+}
+
+.log-list {
+  max-height: 200px;
+  overflow-y: auto;
+  border-top: 1px solid #eee;
+  padding-top: 8px;
+}
+
+.log-item {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.log-item:last-child {
+  margin-bottom: 0;
+}
+
+.log-time {
+  color: #666;
+  margin-right: 4px;
+}
+
+.log-event {
+  font-weight: 500;
+  margin-right: 4px;
+}
+
+.log-device {
+  color: #1976d2;
+}
+
+.log-empty {
+  font-size: 14px;
+  color: #999;
+}
+
+/* Mode title used on User and Admin pages */
+.mode-title {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Generic container used on pages to constrain content width */
+.page-section {
+  max-width: 960px;
+  margin: 0 auto;
+}

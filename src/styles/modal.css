@@ -1,0 +1,80 @@
+/* Styles for the shared modal system */
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px 20px;
+  max-width: 360px;
+  width: 90%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.modal-title {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.modal-message {
+  margin-bottom: 16px;
+  font-size: 16px;
+  color: #555;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.modal-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.modal-button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2196f3;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  flex: 1;
+}
+
+.modal-button:hover {
+  background-color: #1976d2;
+}
+
+.modal-button.secondary {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.modal-button.secondary:hover {
+  background-color: #c7c7c7;
+}
